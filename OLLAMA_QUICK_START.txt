@@ -1,0 +1,61 @@
+# 🦙 Ollama Quick Start
+
+Your app is configured for **Ollama** - free local LLM!
+
+## ⚡ 5-Minute Setup
+
+### 1. Install Ollama
+- Download from [ollama.ai](https://ollama.ai)
+- Install for Windows, Mac, or Linux
+- Run the installer
+
+### 2. Pull a Model
+```powershell
+ollama pull llama2
+```
+
+### 3. Start Ollama Server
+```powershell
+ollama serve
+```
+
+Keep this terminal open!
+
+### 4. Create Environment File
+```powershell
+cp .env.example .env.local
+```
+
+(Already configured for Ollama!)
+
+### 5. Start Chat App
+```powershell
+npm run dev
+```
+
+Open http://localhost:3000 and start chatting! 🎉
+
+---
+
+## 📋 What's Already Configured
+
+Your `.env.local` automatically uses:
+```
+OLLAMA_API_URL=http://localhost:11434
+OLLAMA_MODEL=llama2
+```
+
+No additional setup needed!
+
+---
+
+## 🚀 That's It!
+
+- ✅ Free (no API costs)
+- ✅ Private (runs locally)
+- ✅ Fast (no network delays)
+- ✅ Works offline
+
+For detailed setup and troubleshooting, see [OLLAMA_SETUP.md](OLLAMA_SETUP.md)
+
+Happy chatting! 🦙✨
