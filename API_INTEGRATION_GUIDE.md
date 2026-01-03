@@ -190,34 +190,7 @@ const result = await response.json();
 const assistantMessage = result[0].generated_text;
 ```
 
----
 
-### 5️⃣ Ollama (Local LLM)
-
-**Setup:**
-```bash
-# Install Ollama from https://ollama.ai
-# Run: ollama run llama2
-# Default URL: http://localhost:11434
-
-OLLAMA_API_URL=http://localhost:11434
-OLLAMA_MODEL=llama2
-```
-
-**Example Implementation:**
-```typescript
-const response = await fetch(
-  `${process.env.OLLAMA_API_URL}/api/chat`,
-  {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      model: process.env.OLLAMA_MODEL,
-      messages: messages,
-      stream: false,
-    }),
-  }
-);
 
 const data = await response.json();
 const assistantMessage = data.message.content;

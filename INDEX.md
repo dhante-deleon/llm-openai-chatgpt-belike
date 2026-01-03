@@ -37,7 +37,7 @@ Welcome! Your modern ChatGPT-like application is complete and running. Use this 
 
 ### 4. [API_INTEGRATION_GUIDE.md](API_INTEGRATION_GUIDE.md)
 **LLM Provider Integration Guide**
-- Supported providers (OpenAI, Claude, Gemini, HuggingFace, Ollama)
+- Supported providers (OpenAI, Claude, Gemini, HuggingFace)
 - Setup for each provider
 - Code examples
 - Request/response formats
